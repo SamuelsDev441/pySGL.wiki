@@ -1,3 +1,4 @@
 # Here you will learn about making servers in SGL(Simple Game Lib)
 ## To start, make sure you have SGL installed.
 #### To make a server, first import SGL, then create a server object. Here's how!
+<img width="500" alt="Screenshot 2024-01-29 163906" src="https://github.com/SamuelsDev441/sgl/assets/154631883/c0834ffe-eff1-4baf-b7ae-9c2a901668b3">
